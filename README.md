@@ -22,8 +22,6 @@ UAS/
 └── Presentation/   # Materi presentasi (belum terisi)
 ```
 
-> Nama folder `Atrikel` memang demikian di proyek ini. Notebook mendeteksi `Artikel` maupun `Atrikel` secara otomatis, jadi keduanya akan berjalan.
-
 ### Dataset
 
 | File | Keterangan |
