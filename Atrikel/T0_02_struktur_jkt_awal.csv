@@ -1,0 +1,28 @@
+Kolom / Indeks,Tipe Data,Non-Null,Missing,Contoh Nilai
+url,str,3553,0,https://www.rumah123.com/properti/bekasi/h...
+price_in_rp,float64,3553,0,2990000000.0
+title,str,3553,0,Rumah cantik Sumarecon Bekasi Lingkungan a...
+address,str,3553,0,"Summarecon Bekasi, Bekasi"
+district,str,3553,0,Summarecon Bekasi
+city,str,3553,0, Bekasi
+lat,float64,3553,0,-6.223945
+long,float64,3553,0,106.9862751
+facilities,str,3553,0,"Tempat Jemuran, Jalur Telepon, Taman,  Taman"
+property_type,str,3552,1,rumah
+ads_id,str,3549,4,hos11360272
+bedrooms,float64,3519,34,4.0
+bathrooms,float64,3524,29,4.0
+land_size_m2,float64,3551,2,239.0
+building_size_m2,float64,3551,2,272.0
+carports,float64,3553,0,0.0
+certificate,str,3412,141,shm - sertifikat hak milik
+electricity,str,3553,0,4400 mah
+maid_bedrooms,float64,3553,0,0.0
+maid_bathrooms,float64,3553,0,1.0
+floors,float64,3547,6,2.0
+building_age,float64,2108,1445,5.0
+year_built,float64,2108,1445,2017.0
+property_condition,str,3307,246,bagus
+building_orientation,str,1906,1647,utara
+garages,float64,3553,0,0.0
+furnishing,str,3166,387,unfurnished

@@ -1,0 +1,4 @@
+Tahapan,Bandung (Baris x Kolom),Jabodetabek (Baris x Kolom)
+0. Dataset Mentah Awal,7611 x 11,3553 x 27
+1. Setelah Schema Alignment,7611 x 9,3553 x 9
+3. Setelah Parsing & Pembersihan,6991 x 9,3434 x 9

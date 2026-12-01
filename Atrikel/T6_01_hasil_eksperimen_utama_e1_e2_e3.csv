@@ -1,0 +1,11 @@
+Tahap,Skenario,Algoritme,Jumlah_Train,Jumlah_Test,MAE_log,RMSE_log,R2_log,MAE_Miliar_Rp,RMSE_Miliar_Rp,R2_Rp,MAPE_Persen,MdAPE_Persen
+Tahap 6 (Eksperimen Utama),E1: Bandung -> Jabodetabek,Regresi Linear Berganda (MLR),5592,687,0.5242,0.6829,0.6464,2.792,10.579,0.1532,71.17,42.86
+Tahap 6 (Eksperimen Utama),E1: Bandung -> Jabodetabek,Random Forest (RF),5592,687,0.3983,0.538,0.7805,2.183,9.683,0.2907,41.35,28.67
+Tahap 6 (Eksperimen Utama),E2: Jabodetabek -> Bandung,Regresi Linear Berganda (MLR),2747,1399,0.5224,0.7314,0.5559,3.916,12.349,-1.9156,85.38,36.48
+Tahap 6 (Eksperimen Utama),E2: Jabodetabek -> Bandung,Random Forest (RF),2747,1399,0.445,0.6129,0.6881,2.512,5.734,0.3714,75.78,34.29
+Tahap 6 (Eksperimen Utama),E3: Bandung + 5% JKT -> Jabodetabek,Regresi Linear Berganda (MLR),5729,687,0.5232,0.6817,0.6477,2.776,10.533,0.1606,70.92,42.77
+Tahap 6 (Eksperimen Utama),E3: Bandung + 5% JKT -> Jabodetabek,Random Forest (RF),5729,687,0.3875,0.5277,0.7888,2.14,9.716,0.2858,40.28,27.79
+Tahap 6 (Eksperimen Utama),E3: Bandung + 10% JKT -> Jabodetabek,Regresi Linear Berganda (MLR),5867,687,0.5219,0.6803,0.6491,2.766,10.499,0.1661,70.7,42.66
+Tahap 6 (Eksperimen Utama),E3: Bandung + 10% JKT -> Jabodetabek,Random Forest (RF),5867,687,0.3723,0.5168,0.7975,2.1,9.67,0.2925,39.06,25.85
+Tahap 6 (Eksperimen Utama),E3: Bandung + 20% JKT -> Jabodetabek,Regresi Linear Berganda (MLR),6141,687,0.5182,0.6768,0.6527,2.767,10.613,0.1478,69.96,42.13
+Tahap 6 (Eksperimen Utama),E3: Bandung + 20% JKT -> Jabodetabek,Random Forest (RF),6141,687,0.3544,0.5021,0.8089,2.085,9.625,0.2991,37.35,24.14

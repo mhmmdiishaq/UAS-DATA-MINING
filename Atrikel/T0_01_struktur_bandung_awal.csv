@@ -1,0 +1,12 @@
+Kolom / Indeks,Tipe Data,Non-Null,Missing,Contoh Nilai
+0,str,7611,0,Rumah
+1,str,145,7466,Premier
+2,str,7611,0,"Rp 2,1 Miliar"
+3,str,7611,0,Cicilan: 7 Jutaan per bulan
+4,str,7611,0,Rumah 2 Lantai Bagus Sertifikat Hak Milik ...
+5,str,7611,0,"Andir, Bandung"
+6,int64,7611,0,3
+7,int64,7611,0,2
+8,int64,7611,0,2
+9,str,7609,2,137 m²
+10,str,7610,1,170 m²

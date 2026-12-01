@@ -1,0 +1,5 @@
+Tahap,Skenario,Algoritme,Jumlah_Train,Jumlah_Test,MAE_log,RMSE_log,R2_log,MAE_Miliar_Rp,RMSE_Miliar_Rp,R2_Rp,MAPE_Persen,MdAPE_Persen
+Tahap 5 (Baseline),B1: Bandung -> Bandung,Regresi Linear Berganda (MLR),5592,1399,0.4936,0.655,0.6438,2.984,9.249,-0.6357,72.01,37.13
+Tahap 5 (Baseline),B1: Bandung -> Bandung,Random Forest (RF),5592,1399,0.3017,0.47,0.8166,1.56,4.143,0.6718,49.57,18.98
+Tahap 5 (Baseline),B2: Jabodetabek -> Jabodetabek,Regresi Linear Berganda (MLR),2747,687,0.42,0.579,0.7458,2.586,10.744,0.1267,55.3,31.44
+Tahap 5 (Baseline),B2: Jabodetabek -> Jabodetabek,Random Forest (RF),2747,687,0.2803,0.4307,0.8593,1.759,8.866,0.4053,32.9,18.23

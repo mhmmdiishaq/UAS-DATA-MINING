@@ -1,0 +1,7 @@
+Algoritme,Skenario_Adaptasi,R2_B2_DalamKota,R2_E1_TanpaAdaptasi,R2_E3_Adaptasi,Pemulihan_R2_RQ2,Pemulihan_Gap_RQ2 (%),MAE_E3_log,MdAPE_E3 (%)
+Regresi Linear Berganda (MLR),E3: Bandung + 5% JKT -> Jabodetabek,0.7458,0.6464,0.6477,0.0013,1.31,0.5232,42.77
+Regresi Linear Berganda (MLR),E3: Bandung + 10% JKT -> Jabodetabek,0.7458,0.6464,0.6491,0.0027,2.72,0.5219,42.66
+Regresi Linear Berganda (MLR),E3: Bandung + 20% JKT -> Jabodetabek,0.7458,0.6464,0.6527,0.0063,6.34,0.5182,42.13
+Random Forest (RF),E3: Bandung + 5% JKT -> Jabodetabek,0.8593,0.7805,0.7888,0.0083,10.53,0.3875,27.79
+Random Forest (RF),E3: Bandung + 10% JKT -> Jabodetabek,0.8593,0.7805,0.7975,0.017,21.57,0.3723,25.85
+Random Forest (RF),E3: Bandung + 20% JKT -> Jabodetabek,0.8593,0.7805,0.8089,0.0284,36.04,0.3544,24.14

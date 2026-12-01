@@ -1,0 +1,8 @@
+Tahap,Skenario,Data_Latih (Baris),Data_Uji (Baris)
+Tahap 5 (Baseline),B1: Bandung -> Bandung,5592,1399
+Tahap 5 (Baseline),B2: Jabodetabek -> Jabodetabek,2747,687
+Tahap 6 (Eksperimen Utama),E1: Bandung -> Jabodetabek,5592,687
+Tahap 6 (Eksperimen Utama),E2: Jabodetabek -> Bandung,2747,1399
+Tahap 6 (Eksperimen Utama),E3: Bandung + 5% JKT -> Jabodetabek,5729,687
+Tahap 6 (Eksperimen Utama),E3: Bandung + 10% JKT -> Jabodetabek,5867,687
+Tahap 6 (Eksperimen Utama),E3: Bandung + 20% JKT -> Jabodetabek,6141,687

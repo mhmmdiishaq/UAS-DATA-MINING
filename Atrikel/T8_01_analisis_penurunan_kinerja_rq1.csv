@@ -1,0 +1,5 @@
+Arah_Transfer,Algoritme,R2_Baseline_DalamKota,R2_LintasKota,Selisih_R2_RQ1,MAE_Baseline,MAE_LintasKota,Kenaikan_MAE_RQ1,MdAPE_Baseline (%),MdAPE_LintasKota (%)
+Target Jabodetabek (BDG -> JKT),Regresi Linear Berganda (MLR),0.7458,0.6464,-0.0994,0.42,0.5242,0.1042,31.44,42.86
+Target Jabodetabek (BDG -> JKT),Random Forest (RF),0.8593,0.7805,-0.0788,0.2803,0.3983,0.118,18.23,28.67
+Target Bandung (JKT -> BDG),Regresi Linear Berganda (MLR),0.6438,0.5559,-0.0879,0.4936,0.5224,0.0288,37.13,36.48
+Target Bandung (JKT -> BDG),Random Forest (RF),0.8166,0.6881,-0.1285,0.3017,0.445,0.1433,18.98,34.29

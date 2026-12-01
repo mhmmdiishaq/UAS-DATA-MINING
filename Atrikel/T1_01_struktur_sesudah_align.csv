@@ -1,0 +1,10 @@
+Nama Kolom Standar,Tipe Data (BDG),Missing (BDG),Tipe Data (JKT),Missing (JKT)
+judul,str,0,str,0
+harga,str,0,float64,0
+lokasi,str,0,str,0
+kamar_tidur,int64,0,float64,34
+kamar_mandi,int64,0,float64,29
+parkir,int64,0,float64,0
+luas_tanah,str,2,float64,2
+luas_bangunan,str,1,float64,2
+kota,str,0,str,0
